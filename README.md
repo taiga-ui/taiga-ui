@@ -162,7 +162,7 @@
 | **開発形態** | 個人開発 |
 | **開発期間** | 約1か月 |
 | **使用技術** | React Native / TypeScript / Expo / Git / GitHub |
-| **担当** | 要件定義・UI/UX設計・アプリ設計・フロントエンド実装 |
+| **担当** | 企画・要件定義・UI/UX設計・アプリ設計・フロントエンド実装 |
 
 #### ✨ 工夫したこと
 
@@ -199,7 +199,6 @@
 #### 🔗 Links
 
 - 📦 **Repository**： [GitHubはこちら](https://github.com/taiga-ui/gakuchika-log)
-
 
 ---
 
