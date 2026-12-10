@@ -122,8 +122,6 @@
 
 - 📄 **Project Portfolio**： [詳細はこちら](https://github.com/taiga-ui/project-portfolio/blob/main/projects/shimekirin.md)
 
-> ※本プロジェクトはチームのPrivate Repositoryで管理されているため、ソースコードは公開していません。
-
 ---
 
 ### 📰 jijii News
